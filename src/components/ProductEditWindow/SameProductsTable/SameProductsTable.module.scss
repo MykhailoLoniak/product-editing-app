@@ -1,0 +1,37 @@
+.container {
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-block: 30px;
+
+    // border: 1px solid red;
+  }
+
+  &__title {
+    margin: 0;
+    padding: 0;
+
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 25px;
+    text-transform: capitalize;
+    color: #525369;
+    // display: inline-block;
+  }
+
+  &__counter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    width: 25px;
+    height: 25px;
+    background-color: var(--counter-color);
+
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--counter-color-text);
+  }
+}

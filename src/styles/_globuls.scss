@@ -1,0 +1,30 @@
+:root {
+  --line-color: rgba(129, 132, 175, 0.15);
+  --button-color: #8184af;
+  --button-text-color: #fff;
+  --property-name-color: #525369;
+  --counter-color: rgba(129, 132, 175, 0.2);
+  --counter-color-text: rgba(82, 83, 105, 0.5);
+  --table-color-text: #525369;
+  --table-color-border: rgba(129, 132, 175, 0.3);
+
+  --font-family: "Raleway", sans-serif;
+  --second-family: "Manrope", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  // background-color: var(--line-color);
+  border-bottom: 1px solid var(--line-color);
+}
+
+.verticalLine {
+  height: 100%;
+  width: 1px;
+  background-color: var(--line-color);
+}
